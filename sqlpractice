@@ -1,0 +1,16 @@
+ Задание 1: Выбрать имена сотрудников, имя которых начинается на гласную букву
+SELECT FirstName
+FROM Employees
+WHERE FirstName LIKE 'A%' 
+   OR FirstName LIKE 'E%' 
+   OR FirstName LIKE 'I%' 
+   OR FirstName LIKE 'O%' 
+   OR FirstName LIKE 'U%';
+
+ Задание 2: Выбрать общее количество сотрудников
+SELECT COUNT(*) 
+FROM Employees;
+
+
+ Задание 2: Выбрать общее количество сотрудников
+SELECT COUNT(*) FROM Employees;
